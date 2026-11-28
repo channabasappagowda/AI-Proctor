@@ -1,0 +1,24 @@
+# Python packages for The Online Exam Proctor.
+# Recommended: Python 3.9 - 3.11 on Windows (see README.md).
+# The original project did not record exact versions, so these are version ranges, not pins.
+# Install with:  pip install -r requirements.txt
+
+# Web app + database
+Flask>=2.3
+Flask-MySQLdb>=1.0.1        # installs mysqlclient (needs a MySQL/MariaDB client library)
+python-dotenv>=1.0          # reads the optional .env file
+
+# Computer vision / AI
+numpy<2
+opencv-python>=4.8,<5
+mediapipe>=0.10,<0.11       # app uses the classic mp.solutions API
+dlib                        # needed by face_recognition (on Windows use a prebuilt wheel or install CMake + C++ build tools)
+face_recognition>=1.3.0
+ultralytics>=8.0            # YOLOv8 (installs PyTorch); licensed AGPL-3.0, see NOTICE.md
+
+# Keyboard / screen / audio monitoring (Windows)
+keyboard
+pyautogui
+PyGetWindow
+pyperclip
+PyAudio
